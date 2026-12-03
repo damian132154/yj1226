@@ -128,6 +128,12 @@ main{max-width:2200px}
  .sg .sr .nm{font-size:17px}.sg .sr figure{grid-column:2;grid-row:1}.sg .sr .finf{grid-column:3;grid-row:1}.sg .sr .fpr{grid-column:2/4;grid-row:2}
  .course{margin-bottom:4px}.tap{display:block;font-size:13px;color:var(--mute);margin-bottom:6px}}
 .tap{display:none}
+.top{align-items:stretch}.ta{display:flex;flex-direction:column}
+.ph{flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(110px,1fr);gap:6px;margin-top:14px}
+.ph figure{position:relative;margin:0;overflow:hidden;border-radius:5px;background:var(--track)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph figcaption{position:absolute;left:0;bottom:0;background:#16181a;color:#fff;font-size:13px;font-weight:700;padding:2px 7px;border-top-right-radius:4px}
+@media(max-width:1000px){.ph{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto}.ph figure{aspect-ratio:4/3}}
 </style>
 </head>
 <body>
@@ -137,7 +143,7 @@ main{max-width:2200px}
  <div class="top"><div><h2 class="c0">숙소 · 재현이 예약한 코너객실</h2>
 <dl class="lg">
 <dt>주소</dt><dd><b>인천 영종구 영종진광장로 32 오션솔레뷰호텔</b> <span class="gm">(옛 주소 중구 · 구읍뱃터 앞)</span><br><a href="https://map.kakao.com/link/map/%EC%88%99%EC%86%8C%20%EC%98%A4%EC%85%98%EC%86%94%EB%A0%88%EB%B7%B0,37.49347,126.57892" target="_blank" rel="noopener">카카오맵</a><a href="https://map.naver.com/p/search/%EC%9D%B8%EC%B2%9C%20%EC%98%81%EC%A2%85%EA%B5%AC%20%EC%98%81%EC%A2%85%EC%A7%84%EA%B4%91%EC%9E%A5%EB%A1%9C%2032" target="_blank" rel="noopener">네이버 지도</a><a href="https://www.airbnb.co.kr/rooms/1595703833986909923" target="_blank" rel="noopener">에어비앤비</a></dd>
-<dt>방</dt><dd>방 2 · 침대 2 · 욕실 1 · 최대 6명 · 에어비앤비 <b>4.66</b> <span class="gm">(후기 76)</span></dd>
+<dt>방</dt><dd>방 2 · 침대 2 (방마다 1) · 여분 베개·담요 · 욕실 1 · 최대 6명 · 에어비앤비 <b>4.66</b> <span class="gm">(후기 76)</span></dd>
 <dt>차</dt><dd><span class="gw walk">건물 주차 무료</span> 숙박 내내 · 전기차 충전 있음</dd>
 <dt>들어가기</dt><dd>셀프 체크인 · 현관 비밀번호 <span class="gm">(체크인·아웃 시간과 비번은 재현이 예약 확인에서)</span></dd>
 <dt>뷰</dt><dd>양쪽 바다 코너방 · 방에서 일출·일몰 · 발코니 · 옥상 루프탑</dd>
@@ -145,7 +151,7 @@ main{max-width:2200px}
 <dt>편의점</dt><dd>1층 편의점 <b>자정까지</b> · 길 건너 GS25 <b>24시간</b> <span class="gm">(자정 넘으면 술 못 삼)</span></dd>
 <dt>다음날 아침</dt><dd>같은 건물 1층 엉클베어베이글 · 카카오 4.6</dd>
 <dt>없는 것</dt><dd class="gm">바베큐 안 됨</dd>
-</dl>
+</dl><div class="ph"><figure><img src="img/r1.jpg" alt="침실 1"><figcaption>침실 1 · 큰 침대 · 바다 코너창</figcaption></figure><figure><img src="img/r2.jpg" alt="침실 2"><figcaption>침실 2 · 침대 1</figcaption></figure><figure><img src="img/r6.jpg" alt="발코니 일몰"><figcaption>발코니 · 일몰</figcaption></figure><figure><img src="img/r3.jpg" alt="주방"><figcaption>주방 · 바 의자 4</figcaption></figure><figure><img src="img/r4.jpg" alt="식탁"><figcaption>식탁</figcaption></figure><figure><img src="img/r5.jpg" alt="욕실"><figcaption>욕실 1 · 샤워부스</figcaption></figure></div>
 </div><div><h2 class="c0">추천 코스 · 화정역 11시 출발</h2><a href="course.jpg" target="_blank"><img class="course" src="course.jpg" alt="12/26 코스: 시간표와 지도"></a></div></div>
 
 
